@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "group": {
+    "id": "ait-pulse",
+    "name": "AIT Pulse",
+    "description": "Local-first test-day schedule coordination suite (desktop GUI applications only; background service workers are excluded)."
+  },
+  "applications": [
+    {
+      "id": "ait-pulse-control",
+      "name": "AIT Pulse",
+      "category": "control",
+      "roleLabelZh": "指挥端",
+      "roleLabelEn": "Control Console"
+    },
+    {
+      "id": "ait-pulse-server",
+      "name": "AIT Pulse Server",
+      "category": "server",
+      "roleLabelZh": "服务管理界面",
+      "roleLabelEn": "Server Manager UI"
+    },
+    {
+      "id": "ait-pulse-board",
+      "name": "AIT Pulse Board",
+      "category": "board",
+      "roleLabelZh": "只读看板",
+      "roleLabelEn": "Read-Only Board"
+    }
+  ]
+}

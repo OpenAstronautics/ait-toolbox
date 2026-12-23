@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="icon-title">
+  <title id="icon-title">AIT Toolbox</title>
+  <rect x="1.8" y="1.8" width="60.4" height="60.4" rx="11.3" fill="#101923" stroke="#40708C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 13 53 H 22 M 27.5 53 H 36.5 M 42 53 H 51" fill="none" stroke="#6BD9EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 10.5 31 L 15 43 H 49 L 53.5 31" fill="none" stroke="#F2F7FF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="22" width="8" height="15" rx="1.7" fill="none" stroke="#5CE1C8" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="28" y="22" width="8" height="15" rx="1.7" fill="none" stroke="#5CE1C8" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="38" y="22" width="8" height="15" rx="1.7" fill="none" stroke="#5CE1C8" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

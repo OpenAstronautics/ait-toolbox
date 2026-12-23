@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "toolbox-local-commands"
+description = "Commands available to the bundled application window."
+commands.allow = ["control_window", "catalog_snapshot", "take_tray_selection", "runtime_diagnostics", "select_application", "favorite_application", "forget_application", "launch_application", "launch_observations", "reveal_location"]

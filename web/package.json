@@ -1,0 +1,25 @@
+{
+  "name": "ait-toolbox-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ait/ait-sdk": "file:.ait/shared/ait-ait-sdk-0.1.0.tgz",
+    "@ait/ait-ui": "file:.ait/shared/ait-ait-ui-0.1.0.tgz",
+    "@tauri-apps/api": "2.13.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.0",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "6.0.3",
+    "vite": "8.3.4"
+  },
+  "license": "Apache-2.0"
+}
