@@ -6,4 +6,4 @@
 
 ## AIT-4L Ownership
 
-AIT Toolbox is an **L1 Micro App** under the pinned [AIT-4L v0.3.0 standard](https://github.com/OpenAstronautics/AITSoftwareCollection/blob/26a4ace93a57af8e35d4872b6b0fd541b0fd33d2/standards/FOUR-LAYER-APPLICATION-ARCHITECTURE.md). See [ARCHITECTURE.md](ARCHITECTURE.md). Keep manual catalog rules in **PRODUCT**, generic shell primitives in **UI** (`@ait/ait-ui`), typed IPC validation in **PLATFORM** (`@ait/ait-sdk`), and narrow Windows operations in **HOST** (`src-tauri/` + `ait-sdk-host`).
+AIT Toolbox is an **L1 Micro App** under the pinned [AIT-4L v0.3.0 standard](https://github.com/OpenAstronautics/AITSoftwareCollection/blob/dc5ba6feebb8302187e3bece629d9853be0b6353/standards/FOUR-LAYER-APPLICATION-ARCHITECTURE.md). See [ARCHITECTURE.md](ARCHITECTURE.md). Keep manual catalog rules in **PRODUCT**, generic shell primitives in **UI** (`@ait/ait-ui`), typed IPC validation in **PLATFORM** (`@ait/ait-sdk`), and narrow Windows operations in **HOST** (`src-tauri/` + `ait-sdk-host`).

@@ -19,14 +19,14 @@ dependencies = [
 
 [[package]]
 name = "ait-sdk-host"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "windows-sys 0.61.2",
 ]
 
 [[package]]
 name = "ait-toolbox"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "ait-toolbox-preflight",
  "rfd",
@@ -39,7 +39,7 @@ dependencies = [
 
 [[package]]
 name = "ait-toolbox-preflight"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "ait-sdk-host",
  "serde",
@@ -3546,7 +3546,7 @@ checksum = "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a"
 
 [[package]]
 name = "toolbox-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "serde",
  "serde_json",

@@ -2,32 +2,32 @@
   "npm": [
     {
       "name": "@ait/ait-ui",
-      "file": "ait-ait-ui-0.1.0.tgz",
-      "version": "0.1.0",
-      "url": "https://github.com/OpenAstronautics/ait-ui/releases/download/v0.1.0/ait-ait-ui-0.1.0.tgz",
-      "sha256": "5d9c5e3a6644bf16f7c7ef4011ff0ac62c236b7a86370888934bc5c9afa7eb72",
-      "bytes": 21343,
-      "integrity": "sha512-zFqf0jvU4kKomBNNQ+9DxjFxejRvYIUomxo/0IjofKYFfZ10V1LtdHSBPeclSO7ClwrNDlh2uTBV6eaSwIBN+g==",
-      "commit": "a85e667f4e6bbbed43776da1d5ebb4b4b647e651"
+      "file": "ait-ait-ui-0.1.1.tgz",
+      "version": "0.1.1",
+      "url": "https://github.com/OpenAstronautics/ait-ui/releases/download/v0.1.1/ait-ait-ui-0.1.1.tgz",
+      "sha256": "ce57c62aaa7a3389f6ef5aacda3586b608869918aa0229e5a5726ec12e1f5327",
+      "bytes": 21441,
+      "integrity": "sha512-NYk4wIYd8l/TX/kZACsASUTdyoc7XOwRzz0gq7nbTMdjEx0BFvi9CoNJceHg8XqtpdcYUZ5NUMnU70rhOm6wYA==",
+      "commit": "a11431bdcec2a671f1d1f8aa51b9d12dd9105f2c"
     },
     {
       "name": "@ait/ait-sdk",
-      "file": "ait-ait-sdk-0.1.0.tgz",
-      "version": "0.1.0",
-      "url": "https://github.com/OpenAstronautics/ait-sdk/releases/download/v0.1.0/ait-ait-sdk-0.1.0.tgz",
-      "sha256": "a2d51d1ad4a7993cddb580f208bfb9d707ec633494e7508468636e1a1d924805",
-      "bytes": 9867,
-      "integrity": "sha512-a/0dwW8JNsiOsHf6sJtDKvzBc9yD23DqWLyZIiBZrUZUBQEDIMueoLo5+3SNQZD8zA3gDgPgAlBzwM3lv1ZToA==",
-      "commit": "e21bea1cfadbbfac0c69b47606c63308ed597266"
+      "file": "ait-ait-sdk-0.1.1.tgz",
+      "version": "0.1.1",
+      "url": "https://github.com/OpenAstronautics/ait-sdk/releases/download/v0.1.1/ait-ait-sdk-0.1.1.tgz",
+      "sha256": "cc14ef26bf2f4485026f981c6d7afb61c383caee32970f5625040bcfc5c2043f",
+      "bytes": 9956,
+      "integrity": "sha512-ScqT4x8QJ789+fb0zkBm7bS3PcFmQL2N2TMtUoRZGEHRaXCK0h5CXGguYkoeipf04PkbURdTSTVrd9+293GfHw==",
+      "commit": "ed90c2224a644a0d279f9aab21e99c7af2d54694"
     }
   ],
   "host": {
     "name": "ait-sdk-host",
-    "version": "0.1.0",
-    "file": "ait-sdk-host-0.1.0.crate",
-    "url": "https://github.com/OpenAstronautics/ait-sdk/releases/download/v0.1.0/ait-sdk-host-0.1.0.crate",
-    "bytes": 16879,
-    "sha256": "3118654bd30d01faa8a5f323dc73ef455b4ceb3ac151bcf6873889af7f9f42cc",
-    "commit": "e21bea1cfadbbfac0c69b47606c63308ed597266"
+    "version": "0.1.1",
+    "file": "ait-sdk-host-0.1.1.crate",
+    "url": "https://github.com/OpenAstronautics/ait-sdk/releases/download/v0.1.1/ait-sdk-host-0.1.1.crate",
+    "bytes": 16966,
+    "sha256": "5681be6c2de98ba8aa8378262b62e81f8773d67ace7711364fe91c5b9bd302a0",
+    "commit": "ed90c2224a644a0d279f9aab21e99c7af2d54694"
   }
 }

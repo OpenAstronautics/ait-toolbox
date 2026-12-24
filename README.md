@@ -7,7 +7,7 @@
 
 ## Status
 
-Public release **v0.1.0** (`Apache-2.0`), part of [OpenAstronautics AIT Software Collection](https://github.com/OpenAstronautics/AITSoftwareCollection). Unsigned engineering release targeting Windows 10/11 x64.
+Public release **v0.1.1** (`Apache-2.0`), part of [OpenAstronautics AIT Software Collection](https://github.com/OpenAstronautics/AITSoftwareCollection). Unsigned engineering release targeting Windows 10/11 x64.
 
 ## What it does
 
@@ -33,7 +33,7 @@ Prerequisites: Node.js 20+, Rust 1.85+ (MSVC toolchain), and shared Evergreen We
 node scripts/provision-shared.mjs --download
 
 # Or offline using verified local release files:
-# node scripts/provision-shared.mjs <abs-dir-with-tgz> <abs-path-to-ait-sdk-host-0.1.0.crate>
+# node scripts/provision-shared.mjs <abs-dir-with-tgz> <abs-path-to-ait-sdk-host-0.1.1.crate>
 
 # 2. Install web dependencies and run frontend tests + build:
 npm --prefix web ci --ignore-scripts
@@ -48,9 +48,9 @@ cargo build --manifest-path src-tauri/Cargo.toml -p ait-toolbox-preflight --rele
 
 ## Dependencies
 
-- `@ait/ait-ui` `0.1.0` ([OpenAstronautics/ait-ui](https://github.com/OpenAstronautics/ait-ui), Apache-2.0)
-- `@ait/ait-sdk` `0.1.0` and `ait-sdk-host` `0.1.0` ([OpenAstronautics/ait-sdk](https://github.com/OpenAstronautics/ait-sdk), Apache-2.0)
-- [ARCHITECTURE.md](ARCHITECTURE.md) (AIT-4L v0.3.0 pinned at `26a4ace93a57`)
+- `@ait/ait-ui` `0.1.1` ([OpenAstronautics/ait-ui](https://github.com/OpenAstronautics/ait-ui), Apache-2.0)
+- `@ait/ait-sdk` `0.1.1` and `ait-sdk-host` `0.1.1` ([OpenAstronautics/ait-sdk](https://github.com/OpenAstronautics/ait-sdk), Apache-2.0)
+- [ARCHITECTURE.md](ARCHITECTURE.md) (AIT-4L v0.3.0 pinned at `dc5ba6feebb8`)
 
 ## License and data
 

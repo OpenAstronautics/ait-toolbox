@@ -24,7 +24,7 @@ Section "Application"
   CreateDirectory "$SMPROGRAMS\AIT Toolbox"
   CreateShortCut "$SMPROGRAMS\AIT Toolbox\AIT Toolbox.lnk" "$INSTDIR\ait-toolbox.exe"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\OpenAstronauticsAITToolbox" "DisplayName" "AIT Toolbox"
-  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\OpenAstronauticsAITToolbox" "DisplayVersion" "0.1.0"
+  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\OpenAstronauticsAITToolbox" "DisplayVersion" "0.1.1"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\OpenAstronauticsAITToolbox" "UninstallString" '"$INSTDIR\Uninstall.exe"'
 SectionEnd
 
