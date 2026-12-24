@@ -7,7 +7,7 @@
 
 ## 当前状态
 
-公开版本 **v0.1.0**（`Apache-2.0`），隶属 [OpenAstronautics AIT Software Collection](https://github.com/OpenAstronautics/AITSoftwareCollection)。面向 Windows 10/11 x64 的未签名开源版本。
+公开版本 **v0.1.1**（`Apache-2.0`），隶属 [OpenAstronautics AIT Software Collection](https://github.com/OpenAstronautics/AITSoftwareCollection)。面向 Windows 10/11 x64 的未签名开源版本。
 
 ## 功能范围
 
@@ -33,7 +33,7 @@
 node scripts/provision-shared.mjs --download
 
 # 或离线使用本地已下载的共享包文件：
-# node scripts/provision-shared.mjs <tgz绝对目录> <ait-sdk-host-0.1.0.crate绝对路径>
+# node scripts/provision-shared.mjs <tgz绝对目录> <ait-sdk-host-0.1.1.crate绝对路径>
 
 # 2. 安装前端依赖、运行测试并构建：
 npm --prefix web ci --ignore-scripts
@@ -48,9 +48,9 @@ cargo build --manifest-path src-tauri/Cargo.toml -p ait-toolbox-preflight --rele
 
 ## 依赖说明
 
-- `@ait/ait-ui` `0.1.0`（[OpenAstronautics/ait-ui](https://github.com/OpenAstronautics/ait-ui)，Apache-2.0）
-- `@ait/ait-sdk` `0.1.0` 与 `ait-sdk-host` `0.1.0`（[OpenAstronautics/ait-sdk](https://github.com/OpenAstronautics/ait-sdk)，Apache-2.0）
-- [ARCHITECTURE.md](ARCHITECTURE.md)（AIT-4L v0.3.0，固定标准提交 `26a4ace93a57`）
+- `@ait/ait-ui` `0.1.1`（[OpenAstronautics/ait-ui](https://github.com/OpenAstronautics/ait-ui)，Apache-2.0）
+- `@ait/ait-sdk` `0.1.1` 与 `ait-sdk-host` `0.1.1`（[OpenAstronautics/ait-sdk](https://github.com/OpenAstronautics/ait-sdk)，Apache-2.0）
+- [ARCHITECTURE.md](ARCHITECTURE.md)（AIT-4L v0.3.0，固定标准提交 `dc5ba6feebb8`）
 
 ## 许可证与数据边界
 
